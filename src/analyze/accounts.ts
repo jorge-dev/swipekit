@@ -63,14 +63,7 @@ export type AccountFilters = {
 };
 
 export type AccountSort =
-  | "auto"
-  | "views30d"
-  | "bestViews"
-  | "medianViews"
-  | "vpf"
-  | "spike"
-  | "followers"
-  | "postsPerWeek";
+  "auto" | "views30d" | "bestViews" | "medianViews" | "vpf" | "spike" | "followers" | "postsPerWeek";
 
 /**
  * Rank on the window only when MOST of these accounts actually posted in it.
